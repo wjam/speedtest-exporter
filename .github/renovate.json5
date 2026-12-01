@@ -4,6 +4,8 @@
     // config:recommended + digest pinning, config migration PRs, abandoned-package detection, and more.
     "config:best-practices",
     "helpers:pinGitHubActionDigestsToSemver",
+    // Stop using semantic commits
+    ":semanticCommitsDisabled",
   ],
 
   // Give dependency updates time to be reviewed by various security companies.
